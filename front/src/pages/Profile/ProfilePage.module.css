@@ -1,0 +1,128 @@
+.wrapper {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.header {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.title {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.avatarRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatarCircle {
+  width: 72px;
+  height: 72px;
+  border-radius: 999px;
+  background: #6366f1;
+  display: grid;
+  place-items: center;
+  color: #e5e7eb;
+  font-size: 2rem;
+}
+
+.userBlock {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.userName {
+  font-weight: 600;
+}
+
+.userEmail {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.chipRow {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  background: #eef2ff;
+  font-size: 0.75rem;
+  color: #4f46e5;
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.sectionTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.sectionBlock {
+  border-radius: 1.25rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 1.1rem 1.25rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.sectionList {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.sectionItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sectionItemLabel {
+  color: #4b5563;
+}
+
+.sectionItemArrow {
+  color: #9ca3af;
+}
+
+.signOutRow {
+  margin-top: 0.5rem;
+}
+
+.signOutButton {
+  width: 100%;
+  border-radius: 1.2rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .statsRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .statsRow {
+    grid-template-columns: 1fr;
+  }
+}

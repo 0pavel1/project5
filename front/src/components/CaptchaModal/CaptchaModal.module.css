@@ -1,0 +1,48 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: grid;
+  place-items: center;
+  z-index: 9999;
+}
+
+.modal {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 1rem;
+  width: 350px;
+  display: grid;
+  gap: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.input {
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  border: none;
+  background: #e5e7eb;
+}
+
+.ok {
+  background: #6366f1;
+  color: white;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.85rem;
+}

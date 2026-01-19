@@ -1,0 +1,23 @@
+.card {
+  border-radius: 1.25rem;
+  background: #ffffff;
+  padding: 1.1rem 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+  border: 1px solid #e5e7eb;
+}
+
+.label {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.value {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.tag {
+  font-size: 0.75rem;
+  color: #4b5563;
+}

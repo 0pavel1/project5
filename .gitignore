@@ -1,0 +1,9 @@
+back/__pycache__/
+back/.*venv/
+.env
+
+
+# --- Node / Frontend ---
+front/node_modules/
+front/dist/
+front/.env.local
